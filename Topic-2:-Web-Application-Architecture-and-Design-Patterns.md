@@ -19,6 +19,24 @@ Students should be able to:
 | 3   | Request-Response Cycle             | Walk through a user action → HTTP request → backend processing → HTTP response.                      |
 | 4   | MVC Design Pattern                 | Model-View-Controller explained with real-world web examples (especially Angular + Spring Boot).     |
 | 5   | Component-Based Architecture       | Modern frontend approach (e.g., Angular, React) and reusable UI logic.                               |
-| 6   | RESTful Architecture               | Optional preview: how APIs are structured with REST principles.                                      |
+| 6   | RESTful Architecture               | Optional preview: how APIs are structured with REST principles.                                      
+
+
+### 💪 Hands-on Activity
+1. Architecture Mapping Exercise: Students sketch the architecture of a sample application (e.g., online bookstore) and label its layers and interactions.
+1. MVC Diagram: Break down an existing Spring Boot or Angular project and identify which part corresponds to Model, View, and Controller.
+1. Request-Response Demo:  Use Postman or browser dev tools to inspect HTTP requests and responses from a sample web app.
+
+
+### 🛠️ Tools to Use
+1. Postman (to visualise HTTP request/response)
+1. Diagrams.net (or draw.io) for architecture diagrams
+1. Spring Boot starter app (to show MVC in action)
+1. Angular CLI (to demonstrate component-based design)
+
+
+### 📚 Suggested Readings / Videos
+1. Intro to MVC Pattern (video or blog)
+1. REST API overview for context
 
 
