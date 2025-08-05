@@ -1,12 +1,16 @@
 ### Goal
 To provide students with a clear conceptual and practical understanding of how web applications are structured, and how design patterns are applied to create scalable, maintainable systems.
 
+
 ### 🎯 Learning Objectives
 Students should be able to:
 1. Explain the structure and components of web application architecture.
 1. Understand the client-server model and request-response cycle.
 1. Identify common web design patterns (e.g., MVC).
 1. Apply design patterns to structure a simple web application.
+
+
+### 📌 Topics to Cover
 
 | Subtopic                                     | Description                                                                                          |
 |---------------------------------------------|------------------------------------------------------------------------------------------------------|
