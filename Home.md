@@ -32,5 +32,5 @@ This course introduces the fundamental concepts, architectures, and methodologie
 |  Quiz 2       | 5%                       |  
 |  Assignment 1 | 15%                      |  
 |  Assignment 2 | 15%                      |  
-|  Assignment   | 20%                      |  
+|  Assignment 3 | 20%                      |  
 |  Examination  | 40%                      |  
