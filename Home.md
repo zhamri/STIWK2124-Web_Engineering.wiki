@@ -1,4 +1,4 @@
-# STIWK2124 Web_Engineering
+# STIWK2124 Web Engineering
 
 ### Synopsis
 
@@ -8,3 +8,28 @@ This course introduces the fundamental concepts, architectures, and methodologie
 1. CLO1 (C5) - Describe the core principles of web engineering in modern web applications.
 2. CLO2 (P5) - Build backend and frontend components of a web application using industry-standard development tools and practices.
 3. CLO3 (C5) - Evaluate the design, functionality, and performance of a full-stack web application through implementation, testing, and deployment.
+
+### Topics
+
+| No. | Topic                             | Week(s) |
+|:---:|-----------------------------------|:-------:|
+|  1. | Introduction to Web Engineering   |    1    |
+|  2. | Web Application Architecture      |    1    |
+|  3. | Version Control & Collaboration   |    1    |
+|  4. | Database Design                   |    2    |
+|  5. | Backend Development               |    2    |
+|  6. | Frontend Development              |    3    |
+|  7. | Web Security                      |    1    |
+|  8. | Testing Web Applications          |    1    |
+|  9. | Deployment and DevOps             |    2    |
+
+### Assessment Methods: 
+
+| Method | Percentage                      |
+|:---|:-----------------------------------:|  
+|  Quiz 1       | 5%                       |    
+|  Quiz 2       | 5%                       |  
+|  Assignment 1 | 15%                      |  
+|  Assignment 2 | 15%                      |  
+|  Assignment   | 20%                      |  
+|  Examination  | 40%                      |  
