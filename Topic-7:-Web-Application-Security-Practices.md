@@ -4,6 +4,8 @@
 
 ### 📌 Topics to Cover
 
-### 🛠️ Hands-on Activity
+### 💪 Hands-on Activity
 
-### 📚 Suggested Readings
+### 🛠️ Tools to Use
+
+### 📚 Suggested Readings/Videos
