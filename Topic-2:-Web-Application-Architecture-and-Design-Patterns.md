@@ -12,11 +12,13 @@ Students should be able to:
 
 ### 📌 Topics to Cover
 
-| Subtopic                                     | Description                                                                                          |
-|---------------------------------------------|------------------------------------------------------------------------------------------------------|
-| **1. Web Application Architecture** | Layers: presentation, application logic, and data. Compare 2-tier, 3-tier, and n-tier architectures. |
-| **2. Client-Server Model**                   | How browsers communicate with servers using HTTP. Statelessness of HTTP.                             |
-| **3. Request-Response Cycle**                | Walk through a user action → HTTP request → backend processing → HTTP response.                      |
-| **4. MVC Design Pattern**                    | Model-View-Controller explained with real-world web examples (especially Angular + Spring Boot).     |                 |
-| **6. Component-Based Architecture**          | Modern frontend approach (e.g., Angular, React) and reusable UI logic.                               |
-| **7. RESTful Architecture**                  | Optional preview: how APIs are structured with REST principles.                                      |
+| No. | Subtopic                           | Description                                                                                          |
+|-----|------------------------------------|------------------------------------------------------------------------------------------------------|
+| 1   | Web Application Architecture Overview | Layers: presentation, application logic, and data. Compare 2-tier, 3-tier, and n-tier architectures. |
+| 2   | Client-Server Model                | How browsers communicate with servers using HTTP. Statelessness of HTTP.                             |
+| 3   | Request-Response Cycle             | Walk through a user action → HTTP request → backend processing → HTTP response.                      |
+| 4   | MVC Design Pattern                 | Model-View-Controller explained with real-world web examples (especially Angular + Spring Boot).     |
+| 5   | Component-Based Architecture       | Modern frontend approach (e.g., Angular, React) and reusable UI logic.                               |
+| 6   | RESTful Architecture               | Optional preview: how APIs are structured with REST principles.                                      |
+
+
