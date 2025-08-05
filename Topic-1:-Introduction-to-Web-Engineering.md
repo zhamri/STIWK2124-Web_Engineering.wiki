@@ -1,3 +1,6 @@
+### Goal
+To distinguish web engineering from general web development, emphasises its importance in software engineering, and prepares students for what's to come in the course.
+
 ### 🎯 Learning Objectives
 
 Students should be able to:
@@ -11,14 +14,14 @@ Students should be able to:
 
 ### 📌 Topics to Cover
 
-| Subtopic                         | Description                                                                                      |
-|----------------------------------|--------------------------------------------------------------------------------------------------|
-| 1. What is Web Engineering?      | Definition, scope, and how it differs from traditional software engineering and web development. |
-| 2. History and Evolution of the Web | Web 1.0 → Web 2.0 → Web 3.0. Technologies and paradigms at each stage.                        |
-| 3. Components of Web Applications | Frontend, backend, database, client-server architecture, HTTP, APIs.                          |
-| 4. Web Engineering Lifecycle     | Planning → Design → Development → Testing → Deployment → Maintenance.                         |
-| 5. Tools and Technologies Overview | HTML, CSS, JavaScript, frameworks (Angular/React), backend (Spring Boot/Node.js), Git, database, deployment tools. |
-| 6. Course Introduction           | Syllabus, assessment methods, group project expectations, GitHub usage, coding standards, tools setup. |
+| No. | Subtopic                         | Description                                                                                      |
+|-----|----------------------------------|--------------------------------------------------------------------------------------------------|
+| 1   | What is Web Engineering?         | Definition, scope, and how it differs from traditional software engineering and web development. |
+| 2   | History and Evolution of the Web | Web 1.0 → Web 2.0 → Web 3.0. Technologies and paradigms at each stage.                          |
+| 3   | Components of Web Applications   | Frontend, backend, database, client-server architecture, HTTP, APIs.                            |
+| 4   | Web Engineering Lifecycle        | Planning → Design → Development → Testing → Deployment → Maintenance.                           |
+| 5   | Tools and Technologies Overview  | HTML, CSS, JavaScript, frameworks (Angular/React), backend (Spring Boot/Node.js), Git, database, deployment tools. |
+| 6   | Course Introduction              | Syllabus, assessment methods, group project expectations, GitHub usage, coding standards, tools setup. |
 
 
 ### 🛠️ Hands-on Activity
