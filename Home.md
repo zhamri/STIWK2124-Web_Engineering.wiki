@@ -22,7 +22,7 @@ This course introduces the fundamental concepts, architectures, and methodologie
 |  7. | Web Application Security Practices               |    1    |
 |  8. | Testing Techniques for Web Applications          |    1    |
 |  9. | Deployment and DevOps                            |    2    |
-|     | Total.                                           |    14   |
+|     | Total                                            |    14   |
 
 ### Assessment Methods: 
 
