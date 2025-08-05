@@ -9,7 +9,7 @@ Students should be able to:
 1. Get an overview of the course structure, expectations, and tools to be used.
 
 
-### Topics to Cover
+### 📌 Topics to Cover
 
 | Subtopic                         | Description                                                                                      |
 |----------------------------------|--------------------------------------------------------------------------------------------------|
