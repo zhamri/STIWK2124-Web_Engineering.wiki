@@ -11,17 +11,17 @@ This course introduces the fundamental concepts, architectures, and methodologie
 
 ### Topics
 
-| No. | Topic                             | Week(s) |
-|:---:|-----------------------------------|:-------:|
-|  1. | Introduction to Web Engineering   |    1    |
-|  2. | Web Application Architecture      |    1    |
-|  3. | Version Control & Collaboration   |    1    |
-|  4. | Database Design                   |    2    |
-|  5. | Backend Development               |    2    |
-|  6. | Frontend Development              |    3    |
-|  7. | Web Security                      |    1    |
-|  8. | Testing Web Applications          |    1    |
-|  9. | Deployment and DevOps             |    2    |
+| No. | Topic                                            | Week(s) |
+|:---:|--------------------------------------------------|:-------:|
+|  1. | Introduction to Web Engineering                  |    1    |
+|  2. | Web Application Architecture and Design Patterns |    1    |
+|  3. | Version Control & Team Collaboration             |    1    |
+|  4. | Database Design and Integration                  |    2    |
+|  5. | Backend Development                              |    2    |
+|  6. | Frontend Development                             |    3    |
+|  7. | Web Application Security Practices               |    1    |
+|  8. | Testing Techniques for Web Applications          |    1    |
+|  9. | Deployment and DevOps                            |    2    |
 
 ### Assessment Methods: 
 
