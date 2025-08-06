@@ -49,7 +49,8 @@ Students should be able to:
 
 ### 📚 Suggested Readings/Videos
 1. W3Schools SQL Tutorial
-1. [Spring Data JPA Official Docs](https://spring.io/projects/spring-data-jpa)
+1. https://spring.io/projects/spring-data-jpa
+1. https://spring.io/guides/gs/accessing-data-jpa
 1. YouTube:
    * ERD and Normalisation Explained
    * Spring Boot + MySQL CRUD REST API Tutorial
