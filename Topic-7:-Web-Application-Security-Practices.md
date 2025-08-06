@@ -40,6 +40,7 @@ Students should be able to:
 
 ### 📚 Suggested Readings/Videos
 1. [OWASP Top 10 (2021)](https://owasp.org/www-project-top-ten/)
+1. https://spring.io/guides/gs/securing-web
 1. [Spring Security + JWT Tutorial](https://www.baeldung.com/spring-security-oauth-jwt)
 1. [Angular Security Best Practices](https://angular.io/guide/security)
 1. YouTube:
