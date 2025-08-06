@@ -56,8 +56,8 @@ Week 2:
 
 
 ### 📚 Suggested Readings/Videos
-1. Docker: Getting Started Guide
-1. Docker Compose Documentation
+1. https://docs.docker.com/
+1. https://dockerlabs.collabnix.com/docker/cheatsheet/
 1. Nginx Reverse Proxy Setup
 1. Traversy Media: Docker Crash Course
 1. DigitalOcean: How to Deploy a Docker App with Nginx & Certbot
