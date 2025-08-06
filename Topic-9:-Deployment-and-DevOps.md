@@ -58,6 +58,7 @@ Week 2:
 ### 📚 Suggested Readings/Videos
 1. https://docs.docker.com/
 1. https://dockerlabs.collabnix.com/docker/cheatsheet/
+1. https://hub.docker.com/
 1. https://docs.github.com/en/actions
 1. Nginx Reverse Proxy Setup
 1. Traversy Media: Docker Crash Course
