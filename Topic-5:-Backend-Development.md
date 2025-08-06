@@ -50,8 +50,9 @@ Week 7: Service Layer, Validation & Error Handling
 
 
 ### 📚 Suggested Readings/Videos
-1. Official Spring Boot Documentation
-1. [Spring Data JPA Documentation](https://spring.io/projects/spring-data-jpa)
+1. https://start.spring.io/
+1. https://docs.spring.io/spring-boot/
+1. https://www.baeldung.com/spring-boot
 1. YouTube:
    * Spring Boot CRUD REST API Tutorial
    * Spring Boot Input Validation
