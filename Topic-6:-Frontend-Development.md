@@ -39,8 +39,8 @@ Students will be able to:
 1. Netlify / Docker / GitHub Pages (for deployment)
 
 ### 📚 Suggested Readings/Videos
-1. [Angular Docs – Getting Started](https://angular.io/start)            
-1. [Angular Forms Guide](https://angular.io/guide/forms-overview)
+1. https://angular.dev/overview
+1. https://material.angular.dev/
 1. YouTube
    * [Angular Crash Course – Traversy Media (YouTube)](https://www.youtube.com/watch?v=3qBXWUpoPHo)
    * Deploy Angular App to Netlify (YouTube)
