@@ -40,6 +40,7 @@ Students should be able to:
 
 ### 📚 Suggested Readings/Videos
 1. https://spring.io/guides/gs/testing-web
+1. https://www.baeldung.com/mockito-series
 1. Testing Angular Apps – Angular Testing Guide
 1. Test Pyramid Explained – Martin Fowler Blog
 1. YouTube:
