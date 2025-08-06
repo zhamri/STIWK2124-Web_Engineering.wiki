@@ -38,6 +38,8 @@ Students will be able to:
 
 ### 📚 Suggested Readings/Videos
 1. [Pro Git Book (Chapter 2 – Git Basics)](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository)
-1. GitHub Docs: Hello World Guide
+1. https://docs.github.com/en
+1. https://github.com/education/students
+1. https://docs.github.com/en/get-started/using-git/about-git
 1. Atlassian Git Tutorials
 1. YouTube: Git & GitHub Crash Course for Beginners (e.g., by Traversy Media)
