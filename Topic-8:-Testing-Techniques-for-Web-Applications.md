@@ -39,7 +39,7 @@ Students should be able to:
 | Coverage    | JaCoCo (Java), Istanbul (JS)      |
 
 ### 📚 Suggested Readings/Videos
-1. Testing Spring Boot Applications – Spring Boot Docs
+1. https://spring.io/guides/gs/testing-web
 1. Testing Angular Apps – Angular Testing Guide
 1. Test Pyramid Explained – Martin Fowler Blog
 1. YouTube:
