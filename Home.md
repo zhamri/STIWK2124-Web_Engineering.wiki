@@ -34,3 +34,18 @@ This course introduces the fundamental concepts, architectures, and methodologie
 |  Assignment 2       | 15%                |  
 |  Assignment 3       | 20%                |  
 |  Final Examination  | 40%                |  
+
+
+### References
+
+1. Bampakos, A. (2025). Learning Angular: A practical guide to building web applications with modern Angular (5th ed). Packt Publishing
+
+1. Duldulao, D. B., & Villafranca, S. R. (2022). Spring Boot and Angular: Hands-on full-stack web development with Java, Spring, and Angular. Packt Publishing Ltd.
+
+1. Leszko, R. (2022). Continuous Delivery with Docker and Jenkins: Create secure applications by building complete CI/CD pipelines. Packt Publishing Ltd.
+
+1. Pressman, R., & Lowe, D. (2008). Web Engineering: A practitioner's approach. McGraw-Hill, Inc.
+
+1. Uluca, D. (2020). Angular for enterprise-ready web applications. Birmingham: Packt Publishing.
+
+1. Uluca, D. (2024). Angular for Enterprise Applications: Build scalable Angular apps using the minimalist Router-first architecture. Packt Publishing Ltd.
