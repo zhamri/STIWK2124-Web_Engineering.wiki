@@ -39,8 +39,20 @@ Students will be able to:
 1. Netlify / Docker / GitHub Pages (for deployment)
 
 ### 📚 Suggested Readings/Videos
-1. https://angular.dev/overview
-1. https://material.angular.dev/
-1. YouTube
+1. Angular
+   * https://angular.dev/overview
+   * https://material.angular.dev/
+2. HTML: HyperText Markup Language
+   * https://developer.mozilla.org/en-US/docs/Web/HTML
+   * https://html.spec.whatwg.org/multipage/
+3. CSS: Cascading Style Sheets
+   * https://developer.mozilla.org/en-US/docs/Web/CSS
+4. JavaScript
+   * https://developer.mozilla.org/en-US/docs/Web/JavaScript
+5. Document Object Model (DOM)
+   * https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model
+6. TypeScript
+   * https://www.typescriptlang.org/docs/
+7. YouTube
    * [Angular Crash Course – Traversy Media (YouTube)](https://www.youtube.com/watch?v=3qBXWUpoPHo)
    * Deploy Angular App to Netlify (YouTube)
