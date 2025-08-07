@@ -53,6 +53,8 @@ Students will be able to:
    * https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model
 6. TypeScript
    * https://www.typescriptlang.org/docs/
-7. YouTube
+7. Bootstrap
+   * https://getbootstrap.com/docs/5.3/getting-started/introduction/
+8. YouTube
    * [Angular Crash Course – Traversy Media (YouTube)](https://www.youtube.com/watch?v=3qBXWUpoPHo)
    * Deploy Angular App to Netlify (YouTube)
