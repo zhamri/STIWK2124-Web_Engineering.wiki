@@ -32,6 +32,11 @@ Students should be able to:
 
 
 ### 📚 Suggested Readings
+1. https://en.wikipedia.org/wiki/Web_engineering
+1. https://en.wikipedia.org/wiki/Web_development
+1. https://www.w3.org/wiki/The_history_of_the_Web (The history of the Web)
+1. https://en.wikibooks.org/wiki/Introduction_to_Information_Technology/Web_Technologies
+1. https://developer.mozilla.org/en-US/docs/Web (Web technology for developers)
 1. Basic HTML & CSS refresher.
 1. Article: “The Evolution of the Web”.
 1. Watch: A short YouTube video about the history of the web (e.g., "What is Web 3.0?").
