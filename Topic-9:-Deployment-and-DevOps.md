@@ -56,11 +56,16 @@ Week 2:
 
 
 ### 📚 Suggested Readings/Videos
-1. https://docs.docker.com/
-1. https://dockerlabs.collabnix.com/docker/cheatsheet/
-1. https://hub.docker.com/
-1. https://docs.github.com/en/actions
+1. Docker
+   * https://docs.docker.com/
+   * https://dockerlabs.collabnix.com/docker/cheatsheet/
+   * https://hub.docker.com/
+1. DevOps
+   * https://en.wikipedia.org/wiki/DevOps
+   * https://en.wikipedia.org/wiki/DevOps_Research_and_Assessment
+1. GitHub Action
+   * https://docs.github.com/en/actions
 1. Nginx Reverse Proxy Setup
 1. Traversy Media: Docker Crash Course
 1. DigitalOcean: How to Deploy a Docker App with Nginx & Certbot
-1. GitHub Actions Documentation
+
