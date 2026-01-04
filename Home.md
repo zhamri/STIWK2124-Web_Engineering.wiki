@@ -29,7 +29,8 @@ This course introduces the fundamental concepts, architectures, and methodologie
 2. MySQL, SQL
 3. Java, Spring Boot
 4. HTML, CSS, JavaScript, TypeScript, Angular, Bootstrap, Angular Material
-5. Docker, Cloud platform, GitHub Action, Linux command, Jenkins, Postman
+5. TestNG, JUnit, Mockito
+6. Docker, Cloud platform, GitHub Action, Linux command, Jenkins, Postman
 
 ### Assessment Methods: 
 
