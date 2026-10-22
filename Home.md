@@ -26,7 +26,7 @@ This course introduces the fundamental concepts, architectures, and methodologie
 
 ### Required Skill
 1. git, GitHub
-2. MySQL, SQL
+2. PostgreSQL, SQL
 3. Java, Spring Boot
 4. HTML, CSS, JavaScript, TypeScript, Angular, Bootstrap, Angular Material
 5. TestNG, JUnit, Mockito
